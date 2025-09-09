@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "938802857061",
+    "project_id": "testing-ali-8e98e",
+    "storage_bucket": "testing-ali-8e98e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:938802857061:android:aa6fa3465218f82b57f28c",
+        "android_client_info": {
+          "package_name": "com.example.firebase_notifications"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0uW9ILwRyDvnFWfQlyYOWwn2SCs0ydbU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
